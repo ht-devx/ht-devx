@@ -32,6 +32,7 @@ P.S. you can find my art over at [anyilia_](https://instagram.com/anyilia_) (Ins
 ### <sub>**🔧&numsp;TOOLS:**</sub>
 * [SVG to CSS `mask`](https://svg-css-mask.gitlab.io/view) (+ [JS version](https://svg-html-minifier.gitlab.io/view))
 * [Google Fonts Stylesheet Generator](https://add-google-fonts.gitlab.io/tool)
+* [Google Fonts to Bunny Fonts stylesheet converter](https://google-to-bunny-fonts.pages.dev)
 * [WordHippo Lite](https://github.com/glenthemes/wordhippo-lite) &ndash; a minimal version of [wordhippo.com](https://wordhippo.com) that offers definitions, synonyms, antonyms, and example sentences of requested words
 * [Random item(s) picker](https://random-items-picker.pages.dev) &ndash; paste/type a plain text list and input the number of items you want to be randomly chosen
 * [ONLYRICS](https://onlyrics.page) &ndash; *only + lyrics → ONLYRICS* :: straightforward lyrics viewer  (runs on [Genius](https://docs.genius.com/))
